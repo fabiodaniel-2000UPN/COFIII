@@ -1,0 +1,13 @@
+C:\Users\HOUSE\source\repos\COFIII\COFIII\bin\Debug\COFIII.exe.config
+C:\Users\HOUSE\source\repos\COFIII\COFIII\bin\Debug\COFIII.exe
+C:\Users\HOUSE\source\repos\COFIII\COFIII\bin\Debug\COFIII.pdb
+C:\Users\HOUSE\source\repos\COFIII\COFIII\obj\Debug\COFIII.csproj.AssemblyReference.cache
+C:\Users\HOUSE\source\repos\COFIII\COFIII\obj\Debug\COFIII.Form1.resources
+C:\Users\HOUSE\source\repos\COFIII\COFIII\obj\Debug\COFIII.Properties.Resources.resources
+C:\Users\HOUSE\source\repos\COFIII\COFIII\obj\Debug\COFIII.csproj.GenerateResource.cache
+C:\Users\HOUSE\source\repos\COFIII\COFIII\obj\Debug\COFIII.csproj.CoreCompileInputs.cache
+C:\Users\HOUSE\source\repos\COFIII\COFIII\obj\Debug\COFIII.exe
+C:\Users\HOUSE\source\repos\COFIII\COFIII\obj\Debug\COFIII.pdb
+C:\Users\HOUSE\source\repos\COFIII\COFIII\obj\Debug\COFIII.FormMenuPrincipal.resources
+C:\Users\HOUSE\source\repos\COFIII\COFIII\obj\Debug\COFIII.Registrov.resources
+C:\Users\HOUSE\source\repos\COFIII\COFIII\obj\Debug\COFIII.FormReportes.resources
